@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #2563eb;
+  --card-background: #ffffff;
+  --text-color: #111827;
+  --muted-color: #6b7280;
+  --heading-size: 32px;
+  --card-padding: 16px;
+  --card-radius: 12px;
+  --page-padding: 24px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-color);
+  background-color: #f9fafb;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--page-padding);
+}
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  padding: 16px 24px;
+  background-color: var(--primary-color);
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a.active {
+  text-decoration: underline;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background-color: var(--card-background);
+  border: 1px solid #e5e7eb;
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
+  min-width: 180px;
+}
+
+.error {
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.search-box input {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
+  margin-top: 16px;
+}
+
+.product-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-weight: bold;
+}
+
+.product-form input[type="text"],
+.product-form input[type="number"] {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-weight: normal;
+}
